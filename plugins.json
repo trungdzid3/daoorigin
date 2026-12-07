@@ -1,0 +1,12 @@
+{
+  "voiceplugin": {
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "apk": "OriginIsle-VoicePlugin.apk"
+  },
+  "backtapplugin": {
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "apk": "OriginIsle-BackTapPlugin.apk"
+  }
+}
