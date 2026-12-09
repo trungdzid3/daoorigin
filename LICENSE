@@ -1,50 +1,81 @@
-Origin Isle — Source-Available, No-Redistribution License
-Copyright (c) 2026 Origin Isle contributors. All rights reserved.
+Origin Isle Việt Nam (Đảo Origin) — Proprietary / Closed Source License
+Copyright (c) 2026 Nguyễn Thành Trung. All Rights Reserved.
 
-This is NOT an open-source license. The source is made visible for transparency
-and personal use only.
+Owner / Chủ sở hữu: Nguyễn Thành Trung (Individual / Cá nhân)
+Contact / Liên hệ: trungdzid3@gmail.com
+EULA: https://github.com/trungdzid3/daoorigin/blob/main/EULA.md
 
-1. Grant. You are permitted to:
-   (a) view and study the source code in this repository; and
-   (b) build the application from this source and install and use the resulting
-       build on devices you personally own or control.
+========================================================================
+ENGLISH (AUTHORITATIVE TERMS)
+========================================================================
 
-2. Restrictions. You may NOT, without the prior written permission of the
-   copyright holder:
-   (a) redistribute, publish, host, mirror, or otherwise make available this
-       source code or any build/binary of it (signed or unsigned), in whole or
-       in part, to any third party;
-   (b) distribute modified versions, forks, or derivative works of this software
-       to any third party;
-   (c) sell, sublicense, or offer this software (modified or not) as a product
-       or service; or
-   (d) remove or alter this notice.
+THIS SOFTWARE IS PROPRIETARY AND CLOSED SOURCE. THIS IS NOT AN OPEN-SOURCE
+LICENSE. ALL RIGHTS, TITLE, AND INTEREST IN AND TO THE SOFTWARE, SOURCE CODE,
+COMPILED BINARIES, ASSETS, UI/UX DESIGNS, AND DOCUMENTATION ARE EXCLUSIVELY
+OWNED BY NGUYỄN THÀNH TRUNG.
 
-   These restrictions exist specifically to prevent third parties from
-   repackaging this app — which reads device notifications — and redistributing
-   a tampered or malware-laced build under this project's name. The official,
-   trusted build is the one signed with the maintainer's key and published on
-   the project's own release page; do not trust any build obtained elsewhere.
+1. Limited License Grant
+   Subject to the End-User License Agreement (EULA), the Owner grants you a
+   personal, limited, non-exclusive, non-transferable, revocable license to
+   install and use official compiled builds of Origin Isle Việt Nam
+   ("Đảo Origin", package namespace com.originisle.android and bundled plugins)
+   solely on Android devices that you personally own or control.
 
-3. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
-   EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
-   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-   DEALINGS IN THE SOFTWARE.
+2. Strict Prohibitions
+   Except to the extent expressly permitted by mandatory applicable law, you
+   may NOT, directly or indirectly, nor permit any third party or automated
+   system to:
+   (a) reverse engineer, decompile, disassemble, decode, decrypt, or attempt
+       to derive the source code, algorithms, or internal logic of the Software;
+   (b) use any AI model, LLM, coding agent, automated decompiler, or static/
+       dynamic analysis pipeline to decompile, reconstruct, summarize, or
+       clone the source code or proprietary behavior of the Software;
+   (c) modify, patch, repackage, re-sign, crack, or create derivative works
+       based on the Software or any part thereof;
+   (d) copy, redistribute, publish, host, mirror, sell, rent, lease, or
+       sublicense the Software or any modified/unmodified build to any third
+       party outside official release channels designated by the Owner; or
+   (e) remove, obscure, or alter any copyright, trademark, EULA, or license
+       notices embedded in the Software, its manifest, resources, or binaries.
 
----
+3. Official Builds & Security
+   Official builds are distributed exclusively through channels authorized by
+   the Owner (such as https://github.com/trungdzid3/daoorigin/releases).
+   Do not trust or redistribute modified or third-party repackaged APKs.
 
-Third-party / interoperability notes:
+4. Interoperability & Third-Party Notices
+   - Package identifiers used for system interoperability (such as
+     com.autonavi.minimap or com.baidu.BaiduMap) belong to their respective
+     owners and are used solely for device compatibility. This Software is an
+     independent work and is not affiliated with, endorsed by, or sponsored
+     by vivo, AutoNavi/AMap, or Baidu.
+   - Open-source third-party libraries bundled with the Software remain
+     governed by their respective licenses as listed in THIRD_PARTY_NOTICES.md.
 
-- This project's `applicationId` intentionally matches a third-party app
-  ("AMap" / 高德地图, com.autonavi.minimap) in order to be granted access to a
-  vivo OriginOS system API that is whitelisted by package name (see README.md).
-  This license covers only the original code in this repository. It does not
-  grant any rights to, and this project is not affiliated with, endorsed by, or
-  associated with AutoNavi/AMap or vivo. Build and use at your own risk, for
-  personal purposes, on your own device.
+5. Disclaimer & Governing Law
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY DAMAGES ARISING FROM
+   THE USE OR INABILITY TO USE THE SOFTWARE. This License is governed by the
+   laws of the Socialist Republic of Vietnam.
 
-- The vivo/OriginOS SuperX protocol itself is not this project's intellectual
-  property; it is documented here for interoperability and educational purposes.
+========================================================================
+TIẾNG VIỆT (TÓM TẮT ĐIỀU KHOẢN BẢN QUYỀN)
+========================================================================
+
+Đây là phần mềm ĐỘC QUYỀN, MÃ NGUỒN ĐÓNG (Proprietary / Closed Source), KHÔNG
+phải phần mềm mã nguồn mở. Toàn bộ quyền sở hữu trí tuệ thuộc về Nguyễn Thành
+Trung (trungdzid3@gmail.com).
+
+1. Quyền sử dụng: Chỉ cấp phép cài đặt và sử dụng bản build chính thức cho
+   mục đích cá nhân trên thiết bị Android thuộc quyền sở hữu của bạn.
+2. Nghiêm cấm:
+   - Dịch ngược (reverse engineer, decompile, disassemble), giải mã hoặc tìm
+     cách khôi phục mã nguồn, thuật toán và cấu trúc nội bộ của ứng dụng.
+   - Sử dụng mô hình AI, LLM, agent tự động hoặc công cụ phân tích để dịch
+     ngược, tái tạo hoặc sao chép logic mã nguồn độc quyền của phần mềm.
+   - Chỉnh sửa, bẻ khóa, đóng gói lại (repackage/mod), phân phối lại, bán
+     hoặc chia sẻ bản dựng ngoài kênh phát hành chính thức của chủ sở hữu.
+   - Xóa hoặc làm sai lệch thông báo bản quyền trong APK, Manifest hoặc DEX.
+3. Thư viện bên thứ ba & Tương thích: Chi tiết giấy phép mã nguồn mở bên thứ
+   ba được ghi nhận riêng tại THIRD_PARTY_NOTICES.md. Ứng dụng hoạt động độc
+   lập, không liên kết với vivo, AutoNavi/AMap hay Baidu.
