@@ -1,0 +1,49 @@
+name: Auto Publish v3.3.0 at 00:00 01/01/2027 (UTC+7)
+
+on:
+  schedule:
+    - cron: '50 16 31 12 *'
+    - cron: '0 17 31 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-v330
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Wait until exact 2027-01-01 00:00:00 UTC+7
+        if: github.event_name == 'schedule'
+        run: |
+          TARGET=1798736400
+          NOW=$(date +%s)
+          DIFF=$((TARGET - NOW))
+          echo "Now=$NOW Target=$TARGET Diff=${DIFF}s"
+          if [ "$DIFF" -gt 0 ] && [ "$DIFF" -le 1800 ]; then
+            echo "Sleeping ${DIFF}s until 2027-01-01 00:00:00 UTC+7..."
+            sleep "$DIFF"
+          fi
+
+      - name: Publish Draft Release v3.3.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RELEASE_ID=$(gh api "repos/${{ github.repository }}/releases" --jq '.[] | select(.draft == true and .tag_name == "v3.3.0") | .id' | head -n 1)
+          if [ -z "$RELEASE_ID" ]; then
+            echo "No draft release v3.3.0 found (already published or missing)."
+            exit 0
+          fi
+          echo "Publishing draft release ID=$RELEASE_ID..."
+          RESULT=$(gh api -X PATCH "repos/${{ github.repository }}/releases/${RELEASE_ID}" -F draft=false -f make_latest=true --jq '{tag_name, draft, html_url}')
+          echo "$RESULT"
+          IS_DRAFT=$(echo "$RESULT" | jq -r '.draft')
+          if [ "$IS_DRAFT" != "false" ]; then
+            echo "ERROR: Release is still draft!"
+            exit 1
+          fi
