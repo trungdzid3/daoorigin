@@ -1,22 +1,22 @@
 {
-    "voiceplugin":  {
-                        "versionCode":  5,
-                        "versionName":  "1.3.0",
-                        "apk":  "OriginIsle-VoicePlugin.apk"
-                    },
-    "backtapplugin":  {
-                          "versionCode":  6,
-                          "versionName":  "1.1.1",
-                          "apk":  "OriginIsle-BackTapPlugin.apk"
-                      },
-    "translateplugin":  {
-                            "versionCode":  6,
-                            "versionName":  "1.2.3",
-                            "apk":  "OriginIsle-TranslatePlugin.apk"
-                        },
-    "shellplugin":  {
-                        "versionCode":  9,
-                        "versionName":  "1.0.8",
-                        "apk":  "OriginIsle-ShellPlugin.apk"
-                    }
+    "voiceplugin": {
+        "versionCode": 5,
+        "versionName": "1.3.0",
+        "apk": "OriginIsle-VoicePlugin.apk"
+    },
+    "backtapplugin": {
+        "versionCode": 6,
+        "versionName": "1.1.1",
+        "apk": "OriginIsle-BackTapPlugin.apk"
+    },
+    "translateplugin": {
+        "versionCode": 7,
+        "versionName": "1.2.4",
+        "apk": "OriginIsle-TranslatePlugin.apk"
+    },
+    "shellplugin": {
+        "versionCode": 9,
+        "versionName": "1.0.8",
+        "apk": "OriginIsle-ShellPlugin.apk"
+    }
 }
