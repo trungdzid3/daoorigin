@@ -1,0 +1,1512 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-14T15:11:05Z",
+  "models": [
+    {
+      "id": "apple_airpods_2",
+      "brand": "Apple",
+      "name": "AirPods 2",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_1_2",
+      "aliases": [
+        "AirPods 2",
+        "airpods 2",
+        "airpod 2",
+        "mv7n2"
+      ],
+      "image_path": "bt_catalog/apple_airpods_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_3",
+      "brand": "Apple",
+      "name": "AirPods 3",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_3_4",
+      "aliases": [
+        "AirPods 3",
+        "airpods 3",
+        "airpod 3",
+        "airpods 3rd"
+      ],
+      "image_path": "bt_catalog/apple_airpods_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_4",
+      "brand": "Apple",
+      "name": "AirPods 4",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_3_4",
+      "aliases": [
+        "AirPods 4",
+        "airpods 4",
+        "airpods 4 anc",
+        "mxp63",
+        "mxp93"
+      ],
+      "image_path": "bt_catalog/apple_airpods_4.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_5",
+      "brand": "Apple",
+      "name": "AirPods 5",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_3_4",
+      "aliases": [
+        "AirPods 5",
+        "airpods 5",
+        "mkfw4",
+        "mkft4"
+      ],
+      "image_path": "bt_catalog/apple_airpods_5.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_pro_2",
+      "brand": "Apple",
+      "name": "AirPods Pro 2",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_pro",
+      "aliases": [
+        "AirPods Pro 2",
+        "airpods pro 2",
+        "airpod pro 2",
+        "mtjv3"
+      ],
+      "image_path": "bt_catalog/apple_airpods_pro_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_pro_3",
+      "brand": "Apple",
+      "name": "AirPods Pro 3",
+      "form_factor": "tws",
+      "fallback_preset": "airpods_pro",
+      "aliases": [
+        "AirPods Pro 3",
+        "airpods pro 3",
+        "airpod pro 3"
+      ],
+      "image_path": "bt_catalog/apple_airpods_pro_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "apple_airpods_max_2",
+      "brand": "Apple",
+      "name": "AirPods Max 2",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "AirPods Max 2",
+        "airpods max",
+        "airpods max 2",
+        "airpod max"
+      ],
+      "image_path": "bt_catalog/apple_airpods_max_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_live",
+      "brand": "Samsung",
+      "name": "Galaxy Buds Live",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_live",
+      "aliases": [
+        "Galaxy Buds Live",
+        "galaxy buds live",
+        "sm r180",
+        "smr180"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_live.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_2_pro",
+      "brand": "Samsung",
+      "name": "Galaxy Buds2 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_2_pro",
+      "aliases": [
+        "Galaxy Buds2 Pro",
+        "galaxy buds2 pro",
+        "galaxy buds 2 pro",
+        "sm r510",
+        "smr510"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_2_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_fe",
+      "brand": "Samsung",
+      "name": "Galaxy Buds FE",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_2_pro",
+      "aliases": [
+        "Galaxy Buds FE",
+        "galaxy buds fe",
+        "buds fe",
+        "sm r400",
+        "smr400"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_fe.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_core",
+      "brand": "Samsung",
+      "name": "Galaxy Buds Core",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_2_pro",
+      "aliases": [
+        "Galaxy Buds Core",
+        "galaxy buds core",
+        "buds core",
+        "sm r410",
+        "r410n"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_core.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_3_pro",
+      "brand": "Samsung",
+      "name": "Galaxy Buds3 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_3",
+      "aliases": [
+        "Galaxy Buds3 Pro",
+        "galaxy buds3 pro",
+        "galaxy buds 3 pro",
+        "buds3 pro",
+        "sm r630",
+        "sm r530"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_3_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "samsung_galaxy_buds_4_pro",
+      "brand": "Samsung",
+      "name": "Galaxy Buds4 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "galaxy_buds_3",
+      "aliases": [
+        "Galaxy Buds4 Pro",
+        "galaxy buds4 pro",
+        "galaxy buds 4 pro",
+        "galaxy buds4",
+        "r640n",
+        "sm r640",
+        "r540n"
+      ],
+      "image_path": "bt_catalog/samsung_galaxy_buds_4_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "sony_wf_1000xm5",
+      "brand": "Sony",
+      "name": "Sony WF-1000XM5",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Sony WF-1000XM5",
+        "wf 1000xm5",
+        "wf1000xm5",
+        "sony wf 1000xm5"
+      ],
+      "image_path": "bt_catalog/sony_wf_1000xm5.webp",
+      "rev": 3
+    },
+    {
+      "id": "sony_wh_1000xm5",
+      "brand": "Sony",
+      "name": "Sony WH-1000XM5",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Sony WH-1000XM5",
+        "wh 1000xm5",
+        "wh1000xm5",
+        "sony wh 1000xm5"
+      ],
+      "image_path": "bt_catalog/sony_wh_1000xm5.webp",
+      "rev": 3
+    },
+    {
+      "id": "sony_wh_1000xm6",
+      "brand": "Sony",
+      "name": "Sony WH-1000XM6",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Sony WH-1000XM6",
+        "wh 1000xm6",
+        "wh1000xm6",
+        "sony wh 1000xm6"
+      ],
+      "image_path": "bt_catalog/sony_wh_1000xm6.webp",
+      "rev": 3
+    },
+    {
+      "id": "sony_ult_wear",
+      "brand": "Sony",
+      "name": "Sony ULT WEAR",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Sony ULT WEAR",
+        "ult wear",
+        "sony ult wear",
+        "wh ult900n"
+      ],
+      "image_path": "bt_catalog/sony_ult_wear.webp",
+      "rev": 3
+    },
+    {
+      "id": "sony_wi_c100",
+      "brand": "Sony",
+      "name": "Sony WI-C100",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "Sony WI-C100",
+        "wi c100",
+        "wic100",
+        "sony wi c100"
+      ],
+      "image_path": "bt_catalog/sony_wi_c100.webp",
+      "rev": 3
+    },
+    {
+      "id": "jbl_tour_pro_3",
+      "brand": "JBL",
+      "name": "JBL Tour Pro 3",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "JBL Tour Pro 3",
+        "jbl tour pro 3",
+        "tour pro 3"
+      ],
+      "image_path": "bt_catalog/jbl_tour_pro_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "jbl_wave_beam_2",
+      "brand": "JBL",
+      "name": "JBL Wave Beam 2",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "JBL Wave Beam 2",
+        "jbl wave beam 2",
+        "wave beam 2",
+        "jbl wave beam"
+      ],
+      "image_path": "bt_catalog/jbl_wave_beam_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "jbl_tune_770nc",
+      "brand": "JBL",
+      "name": "JBL Tune 770NC",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "JBL Tune 770NC",
+        "jbl tune 770nc",
+        "tune 770nc"
+      ],
+      "image_path": "bt_catalog/jbl_tune_770nc.webp",
+      "rev": 3
+    },
+    {
+      "id": "jbl_tour_one_m3",
+      "brand": "JBL",
+      "name": "JBL Tour One M3",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "JBL Tour One M3",
+        "jbl tour one m3",
+        "tour one m3",
+        "jbl tour one"
+      ],
+      "image_path": "bt_catalog/jbl_tour_one_m3.webp",
+      "rev": 3
+    },
+    {
+      "id": "jbl_soundgear_sense",
+      "brand": "JBL",
+      "name": "JBL Soundgear Sense",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "JBL Soundgear Sense",
+        "jbl soundgear sense",
+        "soundgear sense"
+      ],
+      "image_path": "bt_catalog/jbl_soundgear_sense.webp",
+      "rev": 3
+    },
+    {
+      "id": "bose_qc_earbuds_gen2",
+      "brand": "Bose",
+      "name": "Bose QC Earbuds Gen 2",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Bose QC Earbuds Gen 2",
+        "bose quietcomfort earbuds",
+        "qc earbuds gen 2",
+        "quietcomfort earbuds gen 2"
+      ],
+      "image_path": "bt_catalog/bose_qc_earbuds_gen2.webp",
+      "rev": 3
+    },
+    {
+      "id": "bose_qc_ultra_earbuds",
+      "brand": "Bose",
+      "name": "Bose QC Ultra Earbuds",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Bose QC Ultra Earbuds",
+        "bose quietcomfort ultra earbuds",
+        "qc ultra earbuds"
+      ],
+      "image_path": "bt_catalog/bose_qc_ultra_earbuds.webp",
+      "rev": 3
+    },
+    {
+      "id": "bose_ultra_open_earbuds",
+      "brand": "Bose",
+      "name": "Bose Ultra Open Earbuds",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Bose Ultra Open Earbuds",
+        "bose ultra open",
+        "ultra open earbuds"
+      ],
+      "image_path": "bt_catalog/bose_ultra_open_earbuds.webp",
+      "rev": 3
+    },
+    {
+      "id": "bose_qc_ultra_headphones",
+      "brand": "Bose",
+      "name": "Bose QC Ultra Headphones",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Bose QC Ultra Headphones",
+        "bose quietcomfort ultra headphones",
+        "bose qc45",
+        "bose quietcomfort 45"
+      ],
+      "image_path": "bt_catalog/bose_qc_ultra_headphones.webp",
+      "rev": 3
+    },
+    {
+      "id": "marshall_minor_iv",
+      "brand": "Marshall",
+      "name": "Marshall Minor IV",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Marshall Minor IV",
+        "marshall minor iv",
+        "minor iv",
+        "marshall minor 4"
+      ],
+      "image_path": "bt_catalog/marshall_minor_iv.webp",
+      "rev": 3
+    },
+    {
+      "id": "marshall_motif_ii_anc",
+      "brand": "Marshall",
+      "name": "Marshall Motif II ANC",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Marshall Motif II ANC",
+        "marshall motif ii",
+        "motif ii anc",
+        "marshall motif 2"
+      ],
+      "image_path": "bt_catalog/marshall_motif_ii_anc.webp",
+      "rev": 3
+    },
+    {
+      "id": "marshall_major_v",
+      "brand": "Marshall",
+      "name": "Marshall Major V",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Marshall Major V",
+        "marshall major v",
+        "marshall major iv",
+        "major v",
+        "major iv"
+      ],
+      "image_path": "bt_catalog/marshall_major_v.webp",
+      "rev": 3
+    },
+    {
+      "id": "marshall_monitor_iii_anc",
+      "brand": "Marshall",
+      "name": "Marshall Monitor III A.N.C.",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Marshall Monitor III A.N.C.",
+        "marshall monitor iii",
+        "marshall milton",
+        "monitor iii anc"
+      ],
+      "image_path": "bt_catalog/marshall_monitor_iii_anc.webp",
+      "rev": 3
+    },
+    {
+      "id": "sennheiser_mtw4",
+      "brand": "Sennheiser",
+      "name": "Sennheiser Momentum TW 4",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Sennheiser Momentum TW 4",
+        "momentum true wireless 4",
+        "momentum tw 4",
+        "mtw4"
+      ],
+      "image_path": "bt_catalog/sennheiser_mtw4.webp",
+      "rev": 3
+    },
+    {
+      "id": "sennheiser_accentum_tw",
+      "brand": "Sennheiser",
+      "name": "Sennheiser Accentum TW",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Sennheiser Accentum TW",
+        "accentum true wireless",
+        "accentum tw"
+      ],
+      "image_path": "bt_catalog/sennheiser_accentum_tw.webp",
+      "rev": 3
+    },
+    {
+      "id": "sennheiser_momentum_4",
+      "brand": "Sennheiser",
+      "name": "Sennheiser Momentum 4",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Sennheiser Momentum 4",
+        "momentum 4 wireless",
+        "sennheiser momentum 4",
+        "accentum wireless"
+      ],
+      "image_path": "bt_catalog/sennheiser_momentum_4.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundcore_liberty_4_pro",
+      "brand": "Soundcore",
+      "name": "Soundcore Liberty 4 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Soundcore Liberty 4 Pro",
+        "liberty 4 pro",
+        "soundcore liberty 4"
+      ],
+      "image_path": "bt_catalog/soundcore_liberty_4_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundcore_r50i_nc",
+      "brand": "Soundcore",
+      "name": "Soundcore R50i NC",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Soundcore R50i NC",
+        "soundcore r50i",
+        "r50i nc",
+        "r60i nc"
+      ],
+      "image_path": "bt_catalog/soundcore_r50i_nc.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundcore_q20i",
+      "brand": "Soundcore",
+      "name": "Soundcore Life Q20i",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Soundcore Life Q20i",
+        "soundcore q20i",
+        "life q20i",
+        "soundcore life q30"
+      ],
+      "image_path": "bt_catalog/soundcore_q20i.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundcore_space_one",
+      "brand": "Soundcore",
+      "name": "Soundcore Space One",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Soundcore Space One",
+        "soundcore space one",
+        "soundcore space 2",
+        "space q45"
+      ],
+      "image_path": "bt_catalog/soundcore_space_one.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundcore_aerofit_2",
+      "brand": "Soundcore",
+      "name": "Soundcore AeroFit 2",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Soundcore AeroFit 2",
+        "soundcore aerofit",
+        "aerofit 2",
+        "aerofit pro",
+        "aeroclip"
+      ],
+      "image_path": "bt_catalog/soundcore_aerofit_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "huawei_freebuds_pro_4",
+      "brand": "Huawei",
+      "name": "Huawei FreeBuds Pro 4",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Huawei FreeBuds Pro 4",
+        "freebuds pro 4",
+        "freebuds pro 3",
+        "huawei freebuds pro"
+      ],
+      "image_path": "bt_catalog/huawei_freebuds_pro_4.webp",
+      "rev": 3
+    },
+    {
+      "id": "huawei_freebuds_6i",
+      "brand": "Huawei",
+      "name": "Huawei FreeBuds 6i",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Huawei FreeBuds 6i",
+        "freebuds 6i",
+        "freebuds 5i",
+        "huawei freebuds 6"
+      ],
+      "image_path": "bt_catalog/huawei_freebuds_6i.webp",
+      "rev": 3
+    },
+    {
+      "id": "huawei_freeclip_2",
+      "brand": "Huawei",
+      "name": "Huawei FreeClip 2",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Huawei FreeClip 2",
+        "huawei freeclip",
+        "freeclip 2",
+        "freeclip"
+      ],
+      "image_path": "bt_catalog/huawei_freeclip_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "huawei_freelace_pro_2",
+      "brand": "Huawei",
+      "name": "Huawei FreeLace Pro 2",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "Huawei FreeLace Pro 2",
+        "freelace pro 2",
+        "huawei freelace",
+        "freelace"
+      ],
+      "image_path": "bt_catalog/huawei_freelace_pro_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "xiaomi_buds_5",
+      "brand": "Xiaomi",
+      "name": "Xiaomi Buds 5",
+      "form_factor": "tws",
+      "fallback_preset": "xiaomi_buds_4_5",
+      "aliases": [
+        "Xiaomi Buds 5",
+        "xiaomi buds 5",
+        "xiaomi buds 5 pro",
+        "xiaomi buds 4 pro"
+      ],
+      "image_path": "bt_catalog/xiaomi_buds_5.webp",
+      "rev": 3
+    },
+    {
+      "id": "xiaomi_buds_3t_pro",
+      "brand": "Xiaomi",
+      "name": "Xiaomi Buds 3T Pro",
+      "form_factor": "tws",
+      "fallback_preset": "xiaomi_buds_3",
+      "aliases": [
+        "Xiaomi Buds 3T Pro",
+        "xiaomi buds 3",
+        "xiaomi buds 3t pro",
+        "flipbuds"
+      ],
+      "image_path": "bt_catalog/xiaomi_buds_3t_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "redmi_buds_6_play",
+      "brand": "Xiaomi",
+      "name": "Redmi Buds 6 Play",
+      "form_factor": "tws",
+      "fallback_preset": "redmi_buds_6_play",
+      "aliases": [
+        "Redmi Buds 6 Play",
+        "redmi buds 6 play",
+        "m2401e1",
+        "buds 6 play"
+      ],
+      "image_path": "bt_catalog/redmi_buds_6_play.webp",
+      "rev": 3
+    },
+    {
+      "id": "redmi_buds_6_pro",
+      "brand": "Xiaomi",
+      "name": "Redmi Buds 6 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Redmi Buds 6 Pro",
+        "redmi buds 6 pro",
+        "redmi buds 6",
+        "redmi buds 5 pro"
+      ],
+      "image_path": "bt_catalog/redmi_buds_6_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "redmi_buds_6_lite",
+      "brand": "Xiaomi",
+      "name": "Redmi Buds 6 Lite",
+      "form_factor": "tws",
+      "fallback_preset": "tws_white",
+      "aliases": [
+        "Redmi Buds 6 Lite",
+        "redmi buds 6 lite",
+        "redmi buds 5",
+        "redmi buds 6 active"
+      ],
+      "image_path": "bt_catalog/redmi_buds_6_lite.webp",
+      "rev": 3
+    },
+    {
+      "id": "xiaomi_openwear_stereo",
+      "brand": "Xiaomi",
+      "name": "Xiaomi OpenWear Stereo",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Xiaomi OpenWear Stereo",
+        "xiaomi openwear",
+        "openwear stereo"
+      ],
+      "image_path": "bt_catalog/xiaomi_openwear_stereo.webp",
+      "rev": 3
+    },
+    {
+      "id": "oppo_enco_air_4_pro",
+      "brand": "OPPO",
+      "name": "OPPO Enco Air4 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "oppo_enco_air",
+      "aliases": [
+        "OPPO Enco Air4 Pro",
+        "oppo enco air4",
+        "enco air 4 pro",
+        "enco air 3"
+      ],
+      "image_path": "bt_catalog/oppo_enco_air_4_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "oppo_enco_buds_3_pro",
+      "brand": "OPPO",
+      "name": "OPPO Enco Buds 3 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "oppo_enco_buds",
+      "aliases": [
+        "OPPO Enco Buds 3 Pro",
+        "oppo enco buds 3",
+        "enco buds 2",
+        "enco buds 3"
+      ],
+      "image_path": "bt_catalog/oppo_enco_buds_3_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "oppo_enco_x3",
+      "brand": "OPPO",
+      "name": "OPPO Enco X3",
+      "form_factor": "tws",
+      "fallback_preset": "oppo_enco_x",
+      "aliases": [
+        "OPPO Enco X3",
+        "oppo enco x3",
+        "oppo enco x2",
+        "enco x3",
+        "enco free3"
+      ],
+      "image_path": "bt_catalog/oppo_enco_x3.webp",
+      "rev": 3
+    },
+    {
+      "id": "oppo_enco_m33",
+      "brand": "OPPO",
+      "name": "OPPO Enco M33",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "OPPO Enco M33",
+        "oppo enco m33",
+        "enco m33",
+        "enco m32",
+        "enco m31"
+      ],
+      "image_path": "bt_catalog/oppo_enco_m33.webp",
+      "rev": 3
+    },
+    {
+      "id": "oppo_enco_clip",
+      "brand": "OPPO",
+      "name": "OPPO Enco Clip",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "OPPO Enco Clip",
+        "oppo enco clip",
+        "enco clip"
+      ],
+      "image_path": "bt_catalog/oppo_enco_clip.webp",
+      "rev": 3
+    },
+    {
+      "id": "vivo_tws_4_hifi",
+      "brand": "Vivo",
+      "name": "Vivo TWS 4 Hi-Fi",
+      "form_factor": "tws",
+      "fallback_preset": "vivo_tws_4",
+      "aliases": [
+        "Vivo TWS 4 Hi-Fi",
+        "vivo tws 4",
+        "vivo tws4",
+        "tws 4 hifi"
+      ],
+      "image_path": "bt_catalog/vivo_tws_4_hifi.webp",
+      "rev": 3
+    },
+    {
+      "id": "vivo_tws_air_3",
+      "brand": "Vivo",
+      "name": "Vivo TWS Air 3",
+      "form_factor": "tws",
+      "fallback_preset": "vivo_tws_4",
+      "aliases": [
+        "Vivo TWS Air 3",
+        "vivo tws air 3",
+        "vivo tws air 2",
+        "vivo earbuds 2"
+      ],
+      "image_path": "bt_catalog/vivo_tws_air_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "vivo_tws_3_pro",
+      "brand": "Vivo",
+      "name": "Vivo TWS 3 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "vivo_tws_2_3",
+      "aliases": [
+        "Vivo TWS 3 Pro",
+        "vivo tws 3",
+        "vivo tws 2",
+        "vivo tws neo"
+      ],
+      "image_path": "bt_catalog/vivo_tws_3_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "iqoo_tws_2",
+      "brand": "Vivo",
+      "name": "iQOO TWS 2",
+      "form_factor": "tws",
+      "fallback_preset": "iqoo_tws",
+      "aliases": [
+        "iQOO TWS 2",
+        "iqoo tws 2",
+        "iqoo tws 1e",
+        "iqoo buds"
+      ],
+      "image_path": "bt_catalog/iqoo_tws_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "realme_buds_air_6_pro",
+      "brand": "Realme",
+      "name": "Realme Buds Air 6 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Realme Buds Air 6 Pro",
+        "realme buds air 6",
+        "realme buds air 5",
+        "buds air 6 pro"
+      ],
+      "image_path": "bt_catalog/realme_buds_air_6_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "realme_buds_t310",
+      "brand": "Realme",
+      "name": "Realme Buds T310",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Realme Buds T310",
+        "realme buds t310",
+        "realme buds t300",
+        "realme buds t110"
+      ],
+      "image_path": "bt_catalog/realme_buds_t310.webp",
+      "rev": 3
+    },
+    {
+      "id": "realme_buds_wireless_3",
+      "brand": "Realme",
+      "name": "Realme Buds Wireless 3",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "Realme Buds Wireless 3",
+        "realme buds wireless 3",
+        "realme buds wireless",
+        "buds wireless 3 neo"
+      ],
+      "image_path": "bt_catalog/realme_buds_wireless_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "oneplus_buds_pro_3",
+      "brand": "OnePlus",
+      "name": "OnePlus Buds Pro 3",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "OnePlus Buds Pro 3",
+        "oneplus buds pro 3",
+        "oneplus buds pro 2"
+      ],
+      "image_path": "bt_catalog/oneplus_buds_pro_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "oneplus_buds_3",
+      "brand": "OnePlus",
+      "name": "OnePlus Buds 3",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "OnePlus Buds 3",
+        "oneplus buds 3",
+        "oneplus nord buds 3"
+      ],
+      "image_path": "bt_catalog/oneplus_buds_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "oneplus_bullets_z2",
+      "brand": "OnePlus",
+      "name": "OnePlus Bullets Wireless Z2",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "OnePlus Bullets Wireless Z2",
+        "bullets wireless z2",
+        "oneplus bullets",
+        "bullets wireless"
+      ],
+      "image_path": "bt_catalog/oneplus_bullets_z2.webp",
+      "rev": 3
+    },
+    {
+      "id": "nothing_ear_3",
+      "brand": "Nothing",
+      "name": "Nothing Ear (2024 / 3)",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Nothing Ear (2024 / 3)",
+        "nothing ear",
+        "nothing ear 3",
+        "nothing ear 3a"
+      ],
+      "image_path": "bt_catalog/nothing_ear_3.webp",
+      "rev": 3
+    },
+    {
+      "id": "nothing_ear_a",
+      "brand": "Nothing",
+      "name": "Nothing Ear (a)",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Nothing Ear (a)",
+        "nothing ear a",
+        "nothing ear (a)"
+      ],
+      "image_path": "bt_catalog/nothing_ear_a.webp",
+      "rev": 3
+    },
+    {
+      "id": "cmf_buds_pro_2",
+      "brand": "Nothing",
+      "name": "CMF Buds Pro 2",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "CMF Buds Pro 2",
+        "cmf buds pro 2",
+        "cmf buds 2",
+        "nothing cmf"
+      ],
+      "image_path": "bt_catalog/cmf_buds_pro_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "beats_studio_buds_plus",
+      "brand": "Beats",
+      "name": "Beats Studio Buds+",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Beats Studio Buds+",
+        "beats studio buds",
+        "studio buds+"
+      ],
+      "image_path": "bt_catalog/beats_studio_buds_plus.webp",
+      "rev": 3
+    },
+    {
+      "id": "beats_studio_pro",
+      "brand": "Beats",
+      "name": "Beats Studio Pro",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Beats Studio Pro",
+        "beats studio pro",
+        "beats solo 4",
+        "beats solo"
+      ],
+      "image_path": "bt_catalog/beats_studio_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "beats_flex",
+      "brand": "Beats",
+      "name": "Beats Flex",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "Beats Flex",
+        "beats flex"
+      ],
+      "image_path": "bt_catalog/beats_flex.webp",
+      "rev": 3
+    },
+    {
+      "id": "baseus_bowie_mz10",
+      "brand": "Baseus",
+      "name": "Baseus Bowie MZ10",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Baseus Bowie MZ10",
+        "baseus bowie mz10",
+        "baseus wm02",
+        "bowie e16"
+      ],
+      "image_path": "bt_catalog/baseus_bowie_mz10.webp",
+      "rev": 3
+    },
+    {
+      "id": "baseus_bowie_30_max",
+      "brand": "Baseus",
+      "name": "Baseus Bowie 30 Max",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Baseus Bowie 30 Max",
+        "baseus bowie 30 max",
+        "bowie d05",
+        "bowie h1",
+        "baseus d02"
+      ],
+      "image_path": "bt_catalog/baseus_bowie_30_max.webp",
+      "rev": 3
+    },
+    {
+      "id": "baseus_bowie_mc1",
+      "brand": "Baseus",
+      "name": "Baseus Bowie MC1",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Baseus Bowie MC1",
+        "baseus bowie mc1",
+        "baseus eli",
+        "eli sport 1"
+      ],
+      "image_path": "bt_catalog/baseus_bowie_mc1.webp",
+      "rev": 3
+    },
+    {
+      "id": "baseus_bowie_p1",
+      "brand": "Baseus",
+      "name": "Baseus Bowie P1",
+      "form_factor": "neckband",
+      "fallback_preset": "neckband",
+      "aliases": [
+        "Baseus Bowie P1",
+        "baseus bowie p1",
+        "baseus p1"
+      ],
+      "image_path": "bt_catalog/baseus_bowie_p1.webp",
+      "rev": 3
+    },
+    {
+      "id": "edifier_neobuds_pro_2",
+      "brand": "Edifier",
+      "name": "Edifier NeoBuds Pro 2",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Edifier NeoBuds Pro 2",
+        "edifier neobuds pro 2",
+        "neobuds pro 2",
+        "edifier x3"
+      ],
+      "image_path": "bt_catalog/edifier_neobuds_pro_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "edifier_w820nb_plus",
+      "brand": "Edifier",
+      "name": "Edifier W820NB Plus",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Edifier W820NB Plus",
+        "edifier w820nb",
+        "w820nb plus",
+        "w830nb"
+      ],
+      "image_path": "bt_catalog/edifier_w820nb_plus.webp",
+      "rev": 3
+    },
+    {
+      "id": "edifier_wh950nb",
+      "brand": "Edifier",
+      "name": "Edifier WH950NB",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Edifier WH950NB",
+        "edifier wh950nb",
+        "wh950nb",
+        "wh700nb",
+        "stax spirit"
+      ],
+      "image_path": "bt_catalog/edifier_wh950nb.webp",
+      "rev": 3
+    },
+    {
+      "id": "edifier_lolliclip",
+      "brand": "Edifier",
+      "name": "Edifier LolliClip",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Edifier LolliClip",
+        "edifier lolliclip",
+        "lolliclip",
+        "edifier comfo"
+      ],
+      "image_path": "bt_catalog/edifier_lolliclip.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundpeats_capsule3_pro",
+      "brand": "SoundPEATS",
+      "name": "SoundPEATS Capsule3 Pro+",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "SoundPEATS Capsule3 Pro+",
+        "capsule3 pro",
+        "soundpeats capsule3",
+        "soundpeats air4 pro"
+      ],
+      "image_path": "bt_catalog/soundpeats_capsule3_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundpeats_pop_clip_2",
+      "brand": "SoundPEATS",
+      "name": "SoundPEATS POP Clip 2",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "SoundPEATS POP Clip 2",
+        "pop clip 2",
+        "soundpeats pop clip",
+        "pearlclip"
+      ],
+      "image_path": "bt_catalog/soundpeats_pop_clip_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "soundpeats_gofree_2",
+      "brand": "SoundPEATS",
+      "name": "SoundPEATS GoFree 2",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "SoundPEATS GoFree 2",
+        "gofree 2",
+        "soundpeats gofree"
+      ],
+      "image_path": "bt_catalog/soundpeats_gofree_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "qcy_ht05_melobuds",
+      "brand": "QCY",
+      "name": "QCY MeloBuds ANC",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "QCY MeloBuds ANC",
+        "qcy ht05",
+        "qcy melobuds",
+        "qcy ht07",
+        "qcy t13"
+      ],
+      "image_path": "bt_catalog/qcy_ht05_melobuds.webp",
+      "rev": 3
+    },
+    {
+      "id": "qcy_h3s",
+      "brand": "QCY",
+      "name": "QCY H3S",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "QCY H3S",
+        "qcy h3s",
+        "qcy h3",
+        "qcy h4",
+        "qcy h2"
+      ],
+      "image_path": "bt_catalog/qcy_h3s.webp",
+      "rev": 3
+    },
+    {
+      "id": "qcy_crossky_c30",
+      "brand": "QCY",
+      "name": "QCY Crossky C30",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "QCY Crossky C30",
+        "qcy crossky c30",
+        "crossky c30",
+        "qcy c30"
+      ],
+      "image_path": "bt_catalog/qcy_crossky_c30.webp",
+      "rev": 3
+    },
+    {
+      "id": "shokz_openrun_pro_2",
+      "brand": "Shokz",
+      "name": "Shokz OpenRun Pro 2",
+      "form_factor": "bone_conduction",
+      "fallback_preset": "bone_conduction",
+      "aliases": [
+        "Shokz OpenRun Pro 2",
+        "shokz openrun",
+        "openrun pro 2",
+        "openrun pro",
+        "aeropex"
+      ],
+      "image_path": "bt_catalog/shokz_openrun_pro_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "shokz_openswim_pro",
+      "brand": "Shokz",
+      "name": "Shokz OpenSwim Pro",
+      "form_factor": "bone_conduction",
+      "fallback_preset": "bone_conduction",
+      "aliases": [
+        "Shokz OpenSwim Pro",
+        "shokz openswim",
+        "openswim pro",
+        "openmove",
+        "opencomm"
+      ],
+      "image_path": "bt_catalog/shokz_openswim_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "shokz_openfit_2_plus",
+      "brand": "Shokz",
+      "name": "Shokz OpenFit 2+",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Shokz OpenFit 2+",
+        "shokz openfit",
+        "openfit 2",
+        "openfit 2+"
+      ],
+      "image_path": "bt_catalog/shokz_openfit_2_plus.webp",
+      "rev": 3
+    },
+    {
+      "id": "shokz_opendots_2",
+      "brand": "Shokz",
+      "name": "Shokz OpenDots 2",
+      "form_factor": "open_ear",
+      "fallback_preset": "open_ear",
+      "aliases": [
+        "Shokz OpenDots 2",
+        "shokz opendots",
+        "opendots 2",
+        "opendots one"
+      ],
+      "image_path": "bt_catalog/shokz_opendots_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "lenovo_le208",
+      "brand": "Lenovo",
+      "name": "Lenovo LE208",
+      "form_factor": "tws",
+      "fallback_preset": "lenovo_le208",
+      "aliases": [
+        "Lenovo LE208",
+        "lenovo le208",
+        "le208",
+        "le 208"
+      ],
+      "image_path": "bt_catalog/lenovo_le208.webp",
+      "rev": 3
+    },
+    {
+      "id": "lenovo_lp40_pro",
+      "brand": "Lenovo",
+      "name": "Lenovo LivePods LP40 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Lenovo LivePods LP40 Pro",
+        "lenovo lp40",
+        "livepods lp40",
+        "thinkplus gm2 pro"
+      ],
+      "image_path": "bt_catalog/lenovo_lp40_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "lenovo_th10",
+      "brand": "Lenovo",
+      "name": "Lenovo Thinkplus TH10",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Lenovo Thinkplus TH10",
+        "lenovo th10",
+        "thinkplus th10",
+        "lenovo th30",
+        "lenovo th40"
+      ],
+      "image_path": "bt_catalog/lenovo_th10.webp",
+      "rev": 3
+    },
+    {
+      "id": "lenovo_x3_pro",
+      "brand": "Lenovo",
+      "name": "Lenovo X3 Pro",
+      "form_factor": "bone_conduction",
+      "fallback_preset": "bone_conduction",
+      "aliases": [
+        "Lenovo X3 Pro",
+        "lenovo x3",
+        "lenovo x4",
+        "lenovo x5",
+        "thinkplus x3"
+      ],
+      "image_path": "bt_catalog/lenovo_x3_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "earfun_air_pro_4",
+      "brand": "EarFun",
+      "name": "EarFun Air Pro 4",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "EarFun Air Pro 4",
+        "earfun air pro 4",
+        "earfun air 2",
+        "earfun free"
+      ],
+      "image_path": "bt_catalog/earfun_air_pro_4.webp",
+      "rev": 3
+    },
+    {
+      "id": "earfun_wave_pro",
+      "brand": "EarFun",
+      "name": "EarFun Wave Pro",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "EarFun Wave Pro",
+        "earfun wave pro",
+        "earfun wave life",
+        "earfun wave"
+      ],
+      "image_path": "bt_catalog/earfun_wave_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "moondrop_space_travel_2",
+      "brand": "Moondrop",
+      "name": "Moondrop Space Travel 2",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Moondrop Space Travel 2",
+        "moondrop space travel",
+        "space travel 2",
+        "moondrop robin"
+      ],
+      "image_path": "bt_catalog/moondrop_space_travel_2.webp",
+      "rev": 3
+    },
+    {
+      "id": "moondrop_golden_ages",
+      "brand": "Moondrop",
+      "name": "Moondrop Golden Ages",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Moondrop Golden Ages",
+        "moondrop golden ages",
+        "moondrop block",
+        "moondrop pill"
+      ],
+      "image_path": "bt_catalog/moondrop_golden_ages.webp",
+      "rev": 3
+    },
+    {
+      "id": "havit_tw967_pro",
+      "brand": "Havit",
+      "name": "Havit TW967 Pro",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Havit TW967 Pro",
+        "havit tw967",
+        "havit tw9",
+        "havit i99"
+      ],
+      "image_path": "bt_catalog/havit_tw967_pro.webp",
+      "rev": 3
+    },
+    {
+      "id": "havit_h655bt",
+      "brand": "Havit",
+      "name": "Havit H655BT",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Havit H655BT",
+        "havit h655bt",
+        "havit h630bt",
+        "havit h6"
+      ],
+      "image_path": "bt_catalog/havit_h655bt.webp",
+      "rev": 3
+    },
+    {
+      "id": "bw_pi8",
+      "brand": "Bowers & Wilkins",
+      "name": "Bowers & Wilkins Pi8",
+      "form_factor": "tws",
+      "fallback_preset": "tws",
+      "aliases": [
+        "Bowers & Wilkins Pi8",
+        "bowers wilkins pi8",
+        "b&w pi8",
+        "pi8",
+        "pi7 s2"
+      ],
+      "image_path": "bt_catalog/bw_pi8.webp",
+      "rev": 3
+    },
+    {
+      "id": "bw_px7_s3",
+      "brand": "Bowers & Wilkins",
+      "name": "Bowers & Wilkins Px7 S3",
+      "form_factor": "over_ear",
+      "fallback_preset": "over_ear",
+      "aliases": [
+        "Bowers & Wilkins Px7 S3",
+        "bowers wilkins px7",
+        "b&w px7",
+        "px7 s3",
+        "px7 s2",
+        "px8"
+      ],
+      "image_path": "bt_catalog/bw_px7_s3.webp",
+      "rev": 3
+    }
+  ]
+}

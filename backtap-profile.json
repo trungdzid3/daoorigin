@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-09T00:40:00+07:00",
+  "default_overrides": {
+    "min_sharpness_ratio": 0.58,
+    "tremor_pre_baseline_min": 1.35,
+    "tremor_prominence_ratio": 2.6
+  },
+  "device_profiles": {
+    "V2405A": {
+      "label": "vivo X200 Pro",
+      "calibrated_peak_z": 6.4,
+      "calibrated_z_ratio": 1.45
+    },
+    "V2413": {
+      "label": "vivo X200 Pro Global",
+      "calibrated_peak_z": 6.4,
+      "calibrated_z_ratio": 1.45
+    },
+    "V2415A": {
+      "label": "vivo X200",
+      "calibrated_peak_z": 6.2,
+      "calibrated_z_ratio": 1.4
+    },
+    "V2405DA": {
+      "label": "vivo X200 Pro mini",
+      "calibrated_peak_z": 6.0,
+      "calibrated_z_ratio": 1.38
+    },
+    "V2454A": {
+      "label": "vivo X200 Ultra",
+      "calibrated_peak_z": 6.6,
+      "calibrated_z_ratio": 1.48
+    },
+    "V2366GA": {
+      "label": "vivo X100 Ultra",
+      "calibrated_peak_z": 6.6,
+      "calibrated_z_ratio": 1.45
+    },
+    "V2324A": {
+      "label": "vivo X100 Pro",
+      "calibrated_peak_z": 6.3,
+      "calibrated_z_ratio": 1.42
+    },
+    "V2309A": {
+      "label": "vivo X100",
+      "calibrated_peak_z": 6.1,
+      "calibrated_z_ratio": 1.4
+    },
+    "V2359A": {
+      "label": "vivo X100s",
+      "calibrated_peak_z": 6.0,
+      "calibrated_z_ratio": 1.38
+    },
+    "V2408A": {
+      "label": "iQOO 13",
+      "calibrated_peak_z": 6.2,
+      "calibrated_z_ratio": 1.42
+    },
+    "V2307A": {
+      "label": "iQOO 12",
+      "calibrated_peak_z": 6.2,
+      "calibrated_z_ratio": 1.42
+    },
+    "V2329A": {
+      "label": "iQOO 12 Pro",
+      "calibrated_peak_z": 6.4,
+      "calibrated_z_ratio": 1.45
+    },
+    "V2425A": {
+      "label": "iQOO Neo10",
+      "calibrated_peak_z": 5.9,
+      "calibrated_z_ratio": 1.36
+    },
+    "V2426A": {
+      "label": "iQOO Neo10 Pro",
+      "calibrated_peak_z": 6.0,
+      "calibrated_z_ratio": 1.38
+    },
+    "V2338A": {
+      "label": "iQOO Neo9",
+      "calibrated_peak_z": 5.9,
+      "calibrated_z_ratio": 1.35
+    },
+    "V2352A": {
+      "label": "iQOO Z9 Turbo",
+      "calibrated_peak_z": 5.8,
+      "calibrated_z_ratio": 1.32
+    }
+  }
+}
