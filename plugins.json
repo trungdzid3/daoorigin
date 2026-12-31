@@ -10,8 +10,8 @@
         "apk": "OriginIsle-BackTapPlugin.apk"
     },
     "translateplugin": {
-        "versionCode": 7,
-        "versionName": "1.2.4",
+        "versionCode": 8,
+        "versionName": "1.2.5",
         "apk": "OriginIsle-TranslatePlugin.apk"
     },
     "shellplugin": {
